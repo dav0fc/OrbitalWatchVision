@@ -1,0 +1,708 @@
+{
+    "total_detectado": 874,
+    "satelites": 102,
+    "lixo_espacial": 772,
+    "alertas": 64,
+    "historico": [
+        {
+            "momento": "2026-05-31 22:17:40",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:17:41",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:17:42",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:17:43",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:17:44",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:17:45",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:17:46",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:17:47",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:17:48",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:17:49",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:17:50",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:17:51",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:17:52",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:17:53",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:17:54",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:39:40",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:39:41",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:39:42",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:39:43",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:39:44",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:39:45",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:39:46",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:39:47",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:39:48",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:39:49",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:39:50",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:39:51",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:39:52",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:39:53",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:39:54",
+            "objetos_no_frame": 3,
+            "satelites": 0,
+            "lixo_espacial": 3,
+            "risco_detectado": true
+        },
+        {
+            "momento": "2026-05-31 22:39:55",
+            "objetos_no_frame": 1,
+            "satelites": 0,
+            "lixo_espacial": 1,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:39:56",
+            "objetos_no_frame": 2,
+            "satelites": 0,
+            "lixo_espacial": 2,
+            "risco_detectado": true
+        },
+        {
+            "momento": "2026-05-31 22:39:57",
+            "objetos_no_frame": 1,
+            "satelites": 0,
+            "lixo_espacial": 1,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:39:58",
+            "objetos_no_frame": 1,
+            "satelites": 0,
+            "lixo_espacial": 1,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:39:59",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:40:00",
+            "objetos_no_frame": 1,
+            "satelites": 0,
+            "lixo_espacial": 1,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:40:01",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:40:02",
+            "objetos_no_frame": 2,
+            "satelites": 1,
+            "lixo_espacial": 1,
+            "risco_detectado": true
+        },
+        {
+            "momento": "2026-05-31 22:40:03",
+            "objetos_no_frame": 1,
+            "satelites": 0,
+            "lixo_espacial": 1,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:40:04",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:40:05",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:40:06",
+            "objetos_no_frame": 1,
+            "satelites": 0,
+            "lixo_espacial": 1,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:40:07",
+            "objetos_no_frame": 1,
+            "satelites": 0,
+            "lixo_espacial": 1,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:40:08",
+            "objetos_no_frame": 1,
+            "satelites": 0,
+            "lixo_espacial": 1,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:40:09",
+            "objetos_no_frame": 1,
+            "satelites": 0,
+            "lixo_espacial": 1,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:40:10",
+            "objetos_no_frame": 1,
+            "satelites": 0,
+            "lixo_espacial": 1,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:40:11",
+            "objetos_no_frame": 1,
+            "satelites": 0,
+            "lixo_espacial": 1,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:40:12",
+            "objetos_no_frame": 1,
+            "satelites": 0,
+            "lixo_espacial": 1,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:40:13",
+            "objetos_no_frame": 1,
+            "satelites": 0,
+            "lixo_espacial": 1,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:40:14",
+            "objetos_no_frame": 2,
+            "satelites": 0,
+            "lixo_espacial": 2,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:40:15",
+            "objetos_no_frame": 1,
+            "satelites": 0,
+            "lixo_espacial": 1,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:40:16",
+            "objetos_no_frame": 1,
+            "satelites": 0,
+            "lixo_espacial": 1,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:40:18",
+            "objetos_no_frame": 16,
+            "satelites": 2,
+            "lixo_espacial": 14,
+            "risco_detectado": true
+        },
+        {
+            "momento": "2026-05-31 22:40:19",
+            "objetos_no_frame": 17,
+            "satelites": 3,
+            "lixo_espacial": 14,
+            "risco_detectado": true
+        },
+        {
+            "momento": "2026-05-31 22:40:20",
+            "objetos_no_frame": 16,
+            "satelites": 1,
+            "lixo_espacial": 15,
+            "risco_detectado": true
+        },
+        {
+            "momento": "2026-05-31 22:40:21",
+            "objetos_no_frame": 15,
+            "satelites": 1,
+            "lixo_espacial": 14,
+            "risco_detectado": true
+        },
+        {
+            "momento": "2026-05-31 22:40:22",
+            "objetos_no_frame": 18,
+            "satelites": 1,
+            "lixo_espacial": 17,
+            "risco_detectado": true
+        },
+        {
+            "momento": "2026-05-31 22:40:23",
+            "objetos_no_frame": 8,
+            "satelites": 0,
+            "lixo_espacial": 8,
+            "risco_detectado": true
+        },
+        {
+            "momento": "2026-05-31 22:40:24",
+            "objetos_no_frame": 11,
+            "satelites": 1,
+            "lixo_espacial": 10,
+            "risco_detectado": true
+        },
+        {
+            "momento": "2026-05-31 22:40:25",
+            "objetos_no_frame": 13,
+            "satelites": 1,
+            "lixo_espacial": 12,
+            "risco_detectado": true
+        },
+        {
+            "momento": "2026-05-31 22:40:26",
+            "objetos_no_frame": 14,
+            "satelites": 1,
+            "lixo_espacial": 13,
+            "risco_detectado": true
+        },
+        {
+            "momento": "2026-05-31 22:40:27",
+            "objetos_no_frame": 9,
+            "satelites": 0,
+            "lixo_espacial": 9,
+            "risco_detectado": true
+        },
+        {
+            "momento": "2026-05-31 22:40:28",
+            "objetos_no_frame": 12,
+            "satelites": 1,
+            "lixo_espacial": 11,
+            "risco_detectado": true
+        },
+        {
+            "momento": "2026-05-31 22:40:29",
+            "objetos_no_frame": 18,
+            "satelites": 1,
+            "lixo_espacial": 17,
+            "risco_detectado": true
+        },
+        {
+            "momento": "2026-05-31 22:40:30",
+            "objetos_no_frame": 18,
+            "satelites": 1,
+            "lixo_espacial": 17,
+            "risco_detectado": true
+        },
+        {
+            "momento": "2026-05-31 22:40:31",
+            "objetos_no_frame": 15,
+            "satelites": 2,
+            "lixo_espacial": 13,
+            "risco_detectado": true
+        },
+        {
+            "momento": "2026-05-31 22:40:32",
+            "objetos_no_frame": 3,
+            "satelites": 0,
+            "lixo_espacial": 3,
+            "risco_detectado": true
+        },
+        {
+            "momento": "2026-05-31 22:40:33",
+            "objetos_no_frame": 1,
+            "satelites": 1,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:40:34",
+            "objetos_no_frame": 2,
+            "satelites": 0,
+            "lixo_espacial": 2,
+            "risco_detectado": true
+        },
+        {
+            "momento": "2026-05-31 22:40:35",
+            "objetos_no_frame": 1,
+            "satelites": 0,
+            "lixo_espacial": 1,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:40:36",
+            "objetos_no_frame": 1,
+            "satelites": 0,
+            "lixo_espacial": 1,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:40:37",
+            "objetos_no_frame": 1,
+            "satelites": 0,
+            "lixo_espacial": 1,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:40:38",
+            "objetos_no_frame": 2,
+            "satelites": 0,
+            "lixo_espacial": 2,
+            "risco_detectado": true
+        },
+        {
+            "momento": "2026-05-31 22:40:39",
+            "objetos_no_frame": 1,
+            "satelites": 0,
+            "lixo_espacial": 1,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:40:40",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:40:41",
+            "objetos_no_frame": 2,
+            "satelites": 0,
+            "lixo_espacial": 2,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:40:42",
+            "objetos_no_frame": 3,
+            "satelites": 0,
+            "lixo_espacial": 3,
+            "risco_detectado": true
+        },
+        {
+            "momento": "2026-05-31 22:40:43",
+            "objetos_no_frame": 5,
+            "satelites": 0,
+            "lixo_espacial": 5,
+            "risco_detectado": true
+        },
+        {
+            "momento": "2026-05-31 22:40:44",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:40:45",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:40:46",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:40:47",
+            "objetos_no_frame": 2,
+            "satelites": 2,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:40:48",
+            "objetos_no_frame": 3,
+            "satelites": 2,
+            "lixo_espacial": 1,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:40:49",
+            "objetos_no_frame": 4,
+            "satelites": 1,
+            "lixo_espacial": 3,
+            "risco_detectado": true
+        },
+        {
+            "momento": "2026-05-31 22:40:50",
+            "objetos_no_frame": 21,
+            "satelites": 3,
+            "lixo_espacial": 18,
+            "risco_detectado": true
+        },
+        {
+            "momento": "2026-05-31 22:40:51",
+            "objetos_no_frame": 22,
+            "satelites": 3,
+            "lixo_espacial": 19,
+            "risco_detectado": true
+        },
+        {
+            "momento": "2026-05-31 22:40:52",
+            "objetos_no_frame": 22,
+            "satelites": 2,
+            "lixo_espacial": 20,
+            "risco_detectado": true
+        },
+        {
+            "momento": "2026-05-31 22:40:53",
+            "objetos_no_frame": 21,
+            "satelites": 3,
+            "lixo_espacial": 18,
+            "risco_detectado": true
+        },
+        {
+            "momento": "2026-05-31 22:40:54",
+            "objetos_no_frame": 26,
+            "satelites": 3,
+            "lixo_espacial": 23,
+            "risco_detectado": true
+        },
+        {
+            "momento": "2026-05-31 22:40:55",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:40:56",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:40:57",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:40:58",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:40:59",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:41:00",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:41:01",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:41:02",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:41:03",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:41:04",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        },
+        {
+            "momento": "2026-05-31 22:41:05",
+            "objetos_no_frame": 0,
+            "satelites": 0,
+            "lixo_espacial": 0,
+            "risco_detectado": false
+        }
+    ]
+}
