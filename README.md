@@ -69,6 +69,9 @@ Exemplos:
 * simulação de satélites e detritos em uma tela.
 
 Quando o sistema detectar objetos próximos demais, será exibido um alerta de risco de aproximação.
+## Video demonstração
+
+[![Veja a demonstração no YouTube](https://youtube.com)](https://youtu.be/HXd7VygwC1c)
 
 ## Estrutura do projeto
 
