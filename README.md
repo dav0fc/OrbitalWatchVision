@@ -17,6 +17,26 @@ Além da detecção em tempo real, o projeto possui uma API local com Flask e um
 * JSON
 * Webcam
 
+## Modelo de IA utilizado
+
+A solução utiliza um modelo de Machine Learning supervisionado do tipo KNN, implementado com o módulo `cv2.ml.KNearest_create()` do OpenCV.
+
+O modelo é treinado com amostras representando dois tipos de objetos orbitais:
+
+- Satélite
+- Lixo espacial
+
+Para cada objeto detectado pela câmera, o sistema extrai características visuais e de movimento:
+
+- área do objeto;
+- proporção entre largura e altura;
+- circularidade;
+- velocidade aproximada.
+
+Essas características são enviadas ao modelo KNN, que realiza a classificação automática do objeto detectado.
+
+A detecção visual é feita com OpenCV, enquanto a classificação é feita pelo modelo de IA.
+
 ## Como instalar
 
 Clone ou baixe o projeto e acesse a pasta:
