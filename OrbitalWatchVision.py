@@ -12,6 +12,9 @@ MAX_AREA = 2500
 RISK_DISTANCE = 90
 DATA_FILE = "orbitalwatch_detections.json"
 
+TRACK_DISTANCE = 85
+TRACK_TTL = 45
+
 SATELLITE_LABEL = 0
 DEBRIS_LABEL = 1
 
@@ -70,17 +73,28 @@ def classify_object(model, area, ratio, circularity, speed):
 
 
 def load_data():
+    base = {
+        "total_detectado": 0,
+        "satelites": 0,
+        "lixo_espacial": 0,
+        "alertas": 0,
+        "historico": []
+    }
+
     try:
         with open(DATA_FILE, "r", encoding="utf-8") as file:
-            return json.load(file)
+            data = json.load(file)
+
+        for key, value in base.items():
+            data.setdefault(key, value)
+
+        return data
+
     except FileNotFoundError:
-        return {
-            "total_detectado": 0,
-            "satelites": 0,
-            "lixo_espacial": 0,
-            "alertas": 0,
-            "historico": []
-        }
+        return base
+
+    except json.JSONDecodeError:
+        return base
 
 
 def save_data(data):
@@ -96,6 +110,10 @@ def detect_objects(frame, previous_positions, model):
 
     kernel = np.ones((3, 3), np.uint8)
     mask = cv2.morphologyEx(mask, cv2.MORPH_OPEN, kernel)
+
+    close_kernel = np.ones((5, 5), np.uint8)
+    mask = cv2.morphologyEx(mask, cv2.MORPH_CLOSE, close_kernel, iterations=2)
+
     mask = cv2.dilate(mask, kernel, iterations=1)
 
     contours, _ = cv2.findContours(mask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
@@ -136,6 +154,8 @@ def detect_objects(frame, previous_positions, model):
         label = classify_object(model, area, ratio, circularity, speed)
 
         objects.append({
+            "id": None,
+            "new": False,
             "x": x,
             "y": y,
             "w": w,
@@ -151,6 +171,75 @@ def detect_objects(frame, previous_positions, model):
         })
 
     return objects, mask
+
+
+def update_tracks(objects, tracks, next_track_id):
+    used_tracks = set()
+    new_objects = []
+
+    for obj in objects:
+        best_id = None
+        best_distance = TRACK_DISTANCE
+
+        for track_id, track in tracks.items():
+            if track_id in used_tracks:
+                continue
+
+            dist = distance((obj["cx"], obj["cy"]), (track["cx"], track["cy"]))
+
+            if dist < best_distance:
+                best_distance = dist
+                best_id = track_id
+
+        if best_id is not None:
+            track = tracks[best_id]
+
+            track["cx"] = obj["cx"]
+            track["cy"] = obj["cy"]
+            track["x"] = obj["x"]
+            track["y"] = obj["y"]
+            track["w"] = obj["w"]
+            track["h"] = obj["h"]
+            track["area"] = obj["area"]
+            track["lost"] = 0
+
+            obj["id"] = best_id
+            obj["label"] = track["label"]
+            obj["type"] = LABELS[track["label"]]
+            obj["new"] = False
+
+            used_tracks.add(best_id)
+
+        else:
+            obj["id"] = next_track_id
+            obj["new"] = True
+
+            tracks[next_track_id] = {
+                "id": next_track_id,
+                "cx": obj["cx"],
+                "cy": obj["cy"],
+                "x": obj["x"],
+                "y": obj["y"],
+                "w": obj["w"],
+                "h": obj["h"],
+                "area": obj["area"],
+                "label": obj["label"],
+                "lost": 0
+            }
+
+            used_tracks.add(next_track_id)
+            new_objects.append(obj)
+
+            next_track_id += 1
+
+    for track_id in list(tracks.keys()):
+        if track_id not in used_tracks:
+            tracks[track_id]["lost"] += 1
+
+            if tracks[track_id]["lost"] > TRACK_TTL:
+                del tracks[track_id]
+
+    return objects, tracks, next_track_id, new_objects
 
 
 def check_risk(objects):
@@ -192,7 +281,10 @@ def draw_objects(frame, objects, risks):
 
         cv2.rectangle(frame, (x, y), (x + w, y + h), color, 2)
 
-        text = obj["type"]
+        text = f"ID {obj['id']} - {obj['type']}"
+
+        if obj["new"]:
+            text = f"Novo {text}"
 
         cv2.putText(
             frame,
@@ -213,7 +305,7 @@ def draw_objects(frame, objects, risks):
         cv2.line(frame, p1, p2, (0, 0, 255), 2)
 
 
-def draw_dashboard(frame, objects, risks, data):
+def draw_dashboard(frame, objects, risks, data, new_objects):
     satellites = sum(1 for obj in objects if obj["label"] == SATELLITE_LABEL)
     debris = sum(1 for obj in objects if obj["label"] == DEBRIS_LABEL)
 
@@ -226,7 +318,7 @@ def draw_dashboard(frame, objects, risks, data):
         status = "Orbita monitorada"
         status_color = (0, 180, 0)
 
-    cv2.rectangle(frame, (10, 10), (620, 180), (0, 0, 0), -1)
+    cv2.rectangle(frame, (10, 10), (700, 205), (0, 0, 0), -1)
 
     cv2.putText(
         frame,
@@ -250,7 +342,7 @@ def draw_dashboard(frame, objects, risks, data):
 
     cv2.putText(
         frame,
-        f"Objetos no frame: {len(objects)}",
+        f"Objetos no frame: {len(objects)} | Novos: {len(new_objects)}",
         (25, 115),
         cv2.FONT_HERSHEY_SIMPLEX,
         0.65,
@@ -270,8 +362,8 @@ def draw_dashboard(frame, objects, risks, data):
 
     cv2.putText(
         frame,
-        f"Total historico: {data['total_detectado']} | Alertas: {data['alertas']}",
-        (25, 170),
+        f"Total unico: {data['total_detectado']} | Alertas: {data['alertas']}",
+        (25, 175),
         cv2.FONT_HERSHEY_SIMPLEX,
         0.55,
         (200, 200, 200),
@@ -279,13 +371,16 @@ def draw_dashboard(frame, objects, risks, data):
     )
 
 
-def update_data(data, objects, risks):
-    satellites = sum(1 for obj in objects if obj["label"] == SATELLITE_LABEL)
-    debris = sum(1 for obj in objects if obj["label"] == DEBRIS_LABEL)
+def update_data(data, objects, risks, new_objects):
+    satellites_frame = sum(1 for obj in objects if obj["label"] == SATELLITE_LABEL)
+    debris_frame = sum(1 for obj in objects if obj["label"] == DEBRIS_LABEL)
 
-    data["total_detectado"] += len(objects)
-    data["satelites"] += satellites
-    data["lixo_espacial"] += debris
+    new_satellites = sum(1 for obj in new_objects if obj["label"] == SATELLITE_LABEL)
+    new_debris = sum(1 for obj in new_objects if obj["label"] == DEBRIS_LABEL)
+
+    data["total_detectado"] += len(new_objects)
+    data["satelites"] += new_satellites
+    data["lixo_espacial"] += new_debris
 
     if risks:
         data["alertas"] += 1
@@ -293,8 +388,11 @@ def update_data(data, objects, risks):
     data["historico"].append({
         "momento": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
         "objetos_no_frame": len(objects),
-        "satelites": satellites,
-        "lixo_espacial": debris,
+        "novos_objetos": len(new_objects),
+        "satelites": satellites_frame,
+        "lixo_espacial": debris_frame,
+        "satelites_novos": new_satellites,
+        "lixo_espacial_novo": new_debris,
         "risco_detectado": len(risks) > 0
     })
 
@@ -314,8 +412,10 @@ def main():
         print("Erro ao abrir a webcam.")
         return
 
-    previous_positions = []
+    tracks = {}
+    next_track_id = 1
     last_save = time.time()
+    last_new_objects = []
 
     while True:
         ret, frame = cap.read()
@@ -325,20 +425,35 @@ def main():
 
         frame = cv2.flip(frame, 1)
 
+        previous_positions = [
+            (track["cx"], track["cy"])
+            for track in tracks.values()
+            if track["lost"] == 0
+        ]
+
         objects, mask = detect_objects(frame, previous_positions, model)
+        objects, tracks, next_track_id, new_objects = update_tracks(
+            objects,
+            tracks,
+            next_track_id
+        )
+
         risks = check_risk(objects)
 
-        previous_positions = [(obj["cx"], obj["cy"]) for obj in objects]
-
-        draw_objects(frame, objects, risks)
-        draw_dashboard(frame, objects, risks, data)
+        if new_objects:
+            last_new_objects = new_objects
+        else:
+            last_new_objects = []
 
         now = time.time()
 
         if now - last_save >= 1:
-            data = update_data(data, objects, risks)
+            data = update_data(data, objects, risks, new_objects)
             save_data(data)
             last_save = now
+
+        draw_objects(frame, objects, risks)
+        draw_dashboard(frame, objects, risks, data, last_new_objects)
 
         cv2.putText(
             frame,
